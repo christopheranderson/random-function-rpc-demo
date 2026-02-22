@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "azure-functions-core-tools": "^2.7.2508"
+    "azure-functions-core-tools": "^4.7.0"
   }
 }
